@@ -15,7 +15,6 @@
 
 const assert = require('assert');
 
-module.exports.timeout = 60000;
 
 const PORT = 15144;
 
@@ -96,3 +95,4 @@ async function run(container, { wait }) {
 }
 
 module.exports = { structure, run };
+module.exports.timeout = 60000;
